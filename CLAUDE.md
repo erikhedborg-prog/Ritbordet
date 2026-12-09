@@ -1,4 +1,10 @@
-# Driftsättning
+# Ritbordet
 
-- Varje commit som hamnar på `main` (merge, squash eller direkt push) ska ha `[skip netlify]` i commitmeddelandet, t.ex. `gh pr merge --squash --subject "Titel (#12) [skip netlify]"`. Då startar Netlify ingen produktionsdeploy.
-- Utelämna `[skip netlify]` bara när användaren uttryckligen ber om att produktion ska deployas.
+Kontorets gemensamma formgivning (CSS-variabler, typsnitt och riktlinjer), se README.md. Repot är ingen publicerad app:
+apparna i app-samling hämtar det som ett npm-paket från GitHub, låst till en viss commit.
+
+# Ändringar
+
+- Kör `npm test` efter ändringar i `ritbordet.css`.
+- En ändring syns i en app först när appens beroende på `ritbordet` pekar på den nya committen.
+- Skriv inte `[skip netlify]` i commitmeddelanden. Repot publiceras inte på Netlify.
